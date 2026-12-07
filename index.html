@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Shahzaib Agriculture &amp; Fertilizers — Smart Agriculture &amp; Crop Nutrition</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "tertiary": "#3f1d00",
+            "surface-container-low": "#f2f4f3",
+            "on-surface": "#191c1c",
+            "on-primary-container": "#86af99",
+            "inverse-primary": "#a5d0b9",
+            "on-background": "#191c1c",
+            "on-tertiary-container": "#e39454",
+            "secondary-fixed": "#b1f0ce",
+            "inverse-on-surface": "#eff1f0",
+            "on-tertiary": "#ffffff",
+            "on-tertiary-fixed": "#2f1400",
+            "primary-fixed": "#c1ecd4",
+            "primary-fixed-dim": "#a5d0b9",
+            "error-container": "#ffdad6",
+            "error": "#ba1a1a",
+            "surface-tint": "#3f6653",
+            "on-error-container": "#93000a",
+            "on-primary-fixed": "#002114",
+            "background": "#f8faf9",
+            "on-secondary-container": "#316e52",
+            "secondary-fixed-dim": "#95d4b3",
+            "on-primary-fixed-variant": "#274e3d",
+            "on-secondary-fixed-variant": "#0e5138",
+            "primary-container": "#1b4332",
+            "surface-variant": "#e1e3e2",
+            "on-tertiary-fixed-variant": "#6f3800",
+            "primary": "#012d1d",
+            "outline": "#717973",
+            "inverse-surface": "#2e3131",
+            "on-error": "#ffffff",
+            "on-primary": "#ffffff",
+            "surface-container-highest": "#e1e3e2",
+            "tertiary-fixed-dim": "#ffb780",
+            "tertiary-container": "#5f2f00",
+            "surface-container-high": "#e6e9e8",
+            "surface-container": "#eceeed",
+            "tertiary-fixed": "#ffdcc4",
+            "on-surface-variant": "#414844",
+            "outline-variant": "#c1c8c2",
+            "surface-container-lowest": "#ffffff",
+            "surface-bright": "#f8faf9",
+            "on-secondary": "#ffffff",
+            "surface-dim": "#d8dada",
+            "on-secondary-fixed": "#002114",
+            "surface": "#f8faf9",
+            "secondary": "#2c694e",
+            "secondary-container": "#aeeecb"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xl": "3rem",
+            "space-sm": "0.5rem",
+            "space-xs": "0.25rem",
+            "space-lg": "1.5rem",
+            "gutter": "1.5rem",
+            "margin": "2rem",
+            "space-md": "1rem"
+          },
+          "fontFamily": {
+            "headline-lg-mobile": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "title-md": ["Plus Jakarta Sans"],
+            "display-lg": ["Plus Jakarta Sans"],
+            "body-lg": ["Inter"],
+            "display-lg-mobile": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "label-sm": ["Inter"],
+            "body-md": ["Inter"],
+            "body-sm": ["Inter"],
+            "label-lg": ["Inter"]
+          },
+          "fontSize": {
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "headline-sm": ["22px", { "lineHeight": "30px", "letterSpacing": "-0.005em", "fontWeight": "600" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "title-md": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .ambient-card {
+      box-shadow: 0 10px 30px -10px rgba(27, 67, 50, 0.08);
+      transition: transform 250ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 250ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .ambient-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 36px -12px rgba(27, 67, 50, 0.14);
+    }
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(16px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .animate-fade-up {
+      animation: fadeInUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- 1. Sticky Modern Navbar -->
+<header class="sticky top-0 w-full z-50 bg-surface/80 backdrop-blur-md shadow-sm transition-all duration-200 ease-out">
+<div class="max-w-7xl mx-auto px-4 md:px-8 flex justify-between items-center w-full h-20">
+<a class="flex items-center gap-2.5 group" href="#home">
+<span class="w-10 h-10 rounded-lg bg-primary flex items-center justify-center text-tertiary-fixed-dim shadow-sm group-hover:bg-primary-container transition-colors duration-200">
+<span class="material-symbols-outlined">eco</span>
+</span>
+<span class="font-title-md text-title-md font-bold tracking-tight text-primary">Shahzaib Agriculture &amp; Fertilizers</span>
+</a>
+<nav aria-label="Main Navigation" class="hidden md:flex items-center gap-7">
+<a class="font-label-lg text-label-lg text-primary font-bold border-b-2 border-primary pb-1 transition-colors duration-200" href="#home">Home</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant pb-1 hover:text-primary transition-colors duration-200" href="#about">About</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant pb-1 hover:text-primary transition-colors duration-200" href="#products">Products</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant pb-1 hover:text-primary transition-colors duration-200" href="#services">Services</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant pb-1 hover:text-primary transition-colors duration-200" href="#testimonials">Testimonials</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant pb-1 hover:text-primary transition-colors duration-200" href="#contact">Contact</a>
+</nav>
+<div class="flex items-center gap-3">
+<a class="hidden sm:inline-flex items-center gap-2 bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg px-5 py-2.5 rounded-lg shadow-sm hover:-translate-y-0.5 transition-all duration-200" href="#contact">
+<span>Get Quote</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<button aria-label="Toggle Menu" class="md:hidden p-2 rounded-lg text-primary hover:bg-surface-container-low transition-colors" id="mobile-menu-btn" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+<!-- Mobile Dropdown Menu -->
+<div class="hidden md:hidden bg-surface-container-lowest px-4 pb-5 pt-2 shadow-md" id="mobile-menu">
+<div class="flex flex-col gap-3">
+<a class="font-label-lg text-label-lg text-primary font-bold py-2" href="#home">Home</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary py-2" href="#about">About</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary py-2" href="#products">Products</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary py-2" href="#services">Services</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary py-2" href="#testimonials">Testimonials</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary py-2" href="#contact">Contact</a>
+<a class="mt-2 inline-flex justify-center items-center gap-2 bg-primary text-on-primary font-label-lg text-label-lg px-5 py-3 rounded-lg" href="#contact">
+<span>Get Quote</span>
+</a>
+</div>
+</div>
+</header>
+<main>
+<!-- 2. Hero Section -->
+<section class="relative w-full min-h-[620px] lg:min-h-[700px] flex items-center overflow-hidden" id="home">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="A sprawling, sunlit commercial agricultural farm at golden hour featuring vibrant emerald green crop rows, a modern green tractor cultivating fertile soil, and lush healthy foliage under a clear sky. Photorealistic editorial photography with deep forest green tones, crisp natural highlights, and warm golden sunlight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDn-ieLC4v1fAEvh29fGlUPqqxVnceDOPYHPEeVBn3pOw7LrdAUbNkvNL0GHICYsKPwM61utkNhIoUberLyZfIB6dHvUp4YvNjMr8kwZ3mCHjg55ybbjIKfldCqfBScS736lC_5bBUKavLqsUcSfxbLnIvXOzMQIKkFic6IXlMqtTMqR3hzNcUuO0_qJDUaPYk7YBZCft3XBqW44rZHJhvs9lGJzx2a-W7YpUJwo6A"/>
+<div class="absolute inset-0 bg-gradient-to-r from-primary/95 via-primary/80 to-primary/40"></div>
+<div class="relative z-10 max-w-7xl mx-auto px-4 md:px-8 py-20 lg:py-28 w-full">
+<div class="max-w-3xl animate-fade-up">
+<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-on-primary/10 backdrop-blur-md border border-on-primary/20 text-tertiary-fixed-dim font-label-sm text-label-sm mb-6">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span>Trusted Agribusiness Partner Since 2010</span>
+</div>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-on-primary mb-6">
+            Growing a Better Future with Smart Agriculture.
+          </h1>
+<p class="font-body-lg text-body-lg text-primary-fixed mb-10 max-w-2xl">
+            Empowering commercial farms and progressive growers with 100% genuine fertilizers, precision crop protection, and science-backed agronomy guidance for maximum harvest yields.
+          </p>
+<div class="flex flex-wrap items-center gap-4">
+<a class="inline-flex items-center gap-2 bg-tertiary-fixed-dim hover:bg-tertiary-fixed text-on-tertiary-fixed font-label-lg text-label-lg px-7 py-3.5 rounded-lg shadow-lg hover:-translate-y-0.5 transition-all duration-200" href="#contact">
+<span>Get Started</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+<a class="inline-flex items-center gap-2 bg-on-primary/10 hover:bg-on-primary/20 backdrop-blur-md border border-on-primary/40 text-on-primary font-label-lg text-label-lg px-7 py-3.5 rounded-lg transition-all duration-200" href="#products">
+<span>Explore Products</span>
+<span class="material-symbols-outlined text-[20px]">inventory_2</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. About Us -->
+<section class="py-20 lg:py-24 bg-background" id="about">
+<div class="max-w-7xl mx-auto px-4 md:px-8">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-6 relative">
+<div class="rounded-xl overflow-hidden shadow-lg aspect-[4/3]">
+<img class="w-full h-full object-cover" data-alt="An experienced agronomist in a crisp white collared shirt inspecting healthy green wheat crops in a lush sunlit field, holding a digital tablet. Clean corporate agricultural photography with deep green foliage, warm golden-hour lighting, and sharp focus." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSY6b251Zqc3hNDkiMcOAN_MffjKYDRVOkVYh_KQNYkwuveGb1R9LOQVqZTs6KcEZfSuMXQ4U1XWyzp6DjHgfZDpJtAZlXvAiGuBFIXf-WaIznm6mV38YUfBOfmEHgQANRykh3FahI-_PMgsTf22Fp0yswHvYYqfS2WZsGkK4iHzqiEAHVpUE_EtcE_8-I4q8T8n0pXgUVOphDJQPWUtsILpRjByPwLDLiv4Xcpd4"/>
+</div>
+<div class="hidden sm:flex items-center gap-4 bg-surface-container-lowest/95 backdrop-blur-md p-5 rounded-xl shadow-lg absolute -bottom-6 -right-4 lg:right-6 border border-outline-variant/30">
+<div class="w-12 h-12 rounded-lg bg-secondary-container text-on-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[28px]">agriculture</span>
+</div>
+<div>
+<p class="font-headline-sm text-headline-sm text-primary">Certified Quality</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Direct Authorized Dealer</p>
+</div>
+</div>
+</div>
+<div class="lg:col-span-6">
+<span class="inline-block font-label-sm text-label-sm uppercase tracking-wider text-secondary bg-secondary-container/50 px-3.5 py-1.5 rounded-full mb-4">
+              About Us
+            </span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary mb-5">
+              Rooted in Integrity, Driven by Agricultural Excellence
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">
+              At <strong class="text-primary font-semibold">Shahzaib Agriculture &amp; Fertilizers</strong>, we bridge the gap between modern agronomic science and everyday farming. Our mission is to equip farmers with authentic, high-efficiency crop nutrition and protection solutions that safeguard soil health and multiply profitability.
+            </p>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">
+              From smallholder farms to large-scale commercial estates, our dedicated team of field specialists provides tailored dosage plans, timely supply chain delivery, and unwavering support throughout every planting and harvest cycle.
+            </p>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-6 border-t border-outline-variant/40">
+<div class="bg-surface-container-lowest p-4 rounded-xl ambient-card">
+<p class="font-headline-md text-headline-md text-primary">15+</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Years Experience</p>
+</div>
+<div class="bg-surface-container-lowest p-4 rounded-xl ambient-card">
+<p class="font-headline-md text-headline-md text-primary">10,000+</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Farmers Served</p>
+</div>
+<div class="bg-surface-container-lowest p-4 rounded-xl ambient-card">
+<p class="font-headline-md text-headline-md text-secondary">100%</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Genuine Products</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Our Products -->
+<section class="py-20 lg:py-24 bg-surface-container-low" id="products">
+<div class="max-w-7xl mx-auto px-4 md:px-8">
+<div class="text-center max-w-2xl mx-auto mb-14">
+<span class="inline-block font-label-sm text-label-sm uppercase tracking-wider text-secondary bg-secondary-container/50 px-3.5 py-1.5 rounded-full mb-3">
+            Our Products
+          </span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary mb-4">
+            Complete Crop Nutrition &amp; Protection
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Explore our six core product categories sourced from leading agricultural manufacturers to ensure peak soil fertility and resilient harvests.
+          </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-6 ambient-card flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 rounded-xl bg-primary-fixed text-on-primary-fixed flex items-center justify-center mb-5">
+<span class="material-symbols-outlined text-[26px]">compost</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-2">FFC Fertilizers</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-5">
+                Authorized supply of Fauji Fertilizer Company’s premier Sona Urea, Sona DAP, and balanced NPK blends for dependable crop vigor.
+              </p>
+</div>
+<a class="inline-flex items-center gap-1.5 font-label-lg text-label-lg text-secondary hover:text-primary transition-colors" href="#featured">
+<span>View Details</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-6 ambient-card flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 rounded-xl bg-primary-fixed text-on-primary-fixed flex items-center justify-center mb-5">
+<span class="material-symbols-outlined text-[26px]">grain</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-2">Urea Fertilizer</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-5">
+                High-nitrogen prilled and granular urea (46% N) engineered for rapid vegetative growth, lush foliage, and higher grain protein.
+              </p>
+</div>
+<a class="inline-flex items-center gap-1.5 font-label-lg text-label-lg text-secondary hover:text-primary transition-colors" href="#featured">
+<span>View Details</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl p-6 ambient-card flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 rounded-xl bg-primary-fixed text-on-primary-fixed flex items-center justify-center mb-5">
+<span class="material-symbols-outlined text-[26px]">psychiatry</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-2">DAP Fertilizer</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-5">
+                Diammonium Phosphate (18-46-0) delivering essential phosphorus and nitrogen for strong root establishment and early crop maturity.
+              </p>
+</div>
+<a class="inline-flex items-center gap-1.5 font-label-lg text-label-lg text-secondary hover:text-primary transition-colors" href="#featured">
+<span>View Details</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface-container-lowest rounded-xl p-6 ambient-card flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 rounded-xl bg-primary-fixed text-on-primary-fixed flex items-center justify-center mb-5">
+<span class="material-symbols-outlined text-[26px]">water_drop</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-2">Agricultural Sprays</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-5">
+                Foliar micronutrients, liquid growth boosters, and targeted sprays that correct deficiencies quickly and enhance flowering.
+              </p>
+</div>
+<a class="inline-flex items-center gap-1.5 font-label-lg text-label-lg text-secondary hover:text-primary transition-colors" href="#featured">
+<span>View Details</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+<!-- Card 5 -->
+<div class="bg-surface-container-lowest rounded-xl p-6 ambient-card flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 rounded-xl bg-primary-fixed text-on-primary-fixed flex items-center justify-center mb-5">
+<span class="material-symbols-outlined text-[26px]">shield</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-2">Pesticides</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-5">
+                Broad-spectrum insecticides, fungicides, and selective herbicides that protect crops from pests, blights, and invasive weeds.
+              </p>
+</div>
+<a class="inline-flex items-center gap-1.5 font-label-lg text-label-lg text-secondary hover:text-primary transition-colors" href="#featured">
+<span>View Details</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+<!-- Card 6 -->
+<div class="bg-surface-container-lowest rounded-xl p-6 ambient-card flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 rounded-xl bg-primary-fixed text-on-primary-fixed flex items-center justify-center mb-5">
+<span class="material-symbols-outlined text-[26px]">spa</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-2">Seeds</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-5">
+                Certified, high-germination hybrid and open-pollinated seeds for wheat, rice, maize, cotton, and seasonal vegetables.
+              </p>
+</div>
+<a class="inline-flex items-center gap-1.5 font-label-lg text-label-lg text-secondary hover:text-primary transition-colors" href="#featured">
+<span>View Details</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. Our Services -->
+<section class="py-20 lg:py-24 bg-background" id="services">
+<div class="max-w-7xl mx-auto px-4 md:px-8">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+<div class="max-w-2xl">
+<span class="inline-block font-label-sm text-label-sm uppercase tracking-wider text-secondary bg-secondary-container/50 px-3.5 py-1.5 rounded-full mb-3">
+              Our Services
+            </span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary">
+              End-to-End Agronomic Support
+            </h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+            Beyond supplying inputs, we partner with growers through every stage of the crop lifecycle.
+          </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<div class="bg-surface-container-lowest rounded-xl p-6 ambient-card border-t-4 border-primary">
+<div class="w-11 h-11 rounded-lg bg-surface-container-low text-primary flex items-center justify-center mb-4">
+<span class="material-symbols-outlined">support_agent</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-2">Agricultural Consulting</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              On-site field diagnostics, soil health assessments, and customized crop rotation strategies.
+            </p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-6 ambient-card border-t-4 border-secondary">
+<div class="w-11 h-11 rounded-lg bg-surface-container-low text-secondary flex items-center justify-center mb-4">
+<span class="material-symbols-outlined">bug_report</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-2">Crop Protection</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Integrated pest management (IPM) schedules and timely spray protocols to prevent yield loss.
+            </p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-6 ambient-card border-t-4 border-tertiary-fixed-dim">
+<div class="w-11 h-11 rounded-lg bg-surface-container-low text-on-tertiary-fixed-variant flex items-center justify-center mb-4">
+<span class="material-symbols-outlined">science</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-2">Fertilizer Solutions</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Precision NPK dosage calculations tailored to crop stage, soil type, and irrigation method.
+            </p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-6 ambient-card border-t-4 border-primary-container">
+<div class="w-11 h-11 rounded-lg bg-surface-container-low text-primary-container flex items-center justify-center mb-4">
+<span class="material-symbols-outlined">menu_book</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-2">Farming Guidance</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Seasonal weather advisories, sowing window alerts, and modern water-saving techniques.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. Why Choose Us -->
+<section class="py-20 lg:py-24 bg-primary text-on-primary">
+<div class="max-w-7xl mx-auto px-4 md:px-8">
+<div class="text-center max-w-2xl mx-auto mb-14">
+<span class="inline-block font-label-sm text-label-sm uppercase tracking-wider text-tertiary-fixed-dim bg-on-primary/10 px-3.5 py-1.5 rounded-full mb-3">
+            Why Choose Us
+          </span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-primary mb-4">
+            The Shahzaib Advantage
+          </h2>
+<p class="font-body-md text-body-md text-primary-fixed">
+            Built on four core pillars that guarantee peace of mind and measurable return on every acre.
+          </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<div class="bg-primary-container/80 backdrop-blur-sm rounded-xl p-6 border border-on-primary/10 hover:border-tertiary-fixed-dim/50 transition-colors duration-200">
+<div class="w-12 h-12 rounded-lg bg-tertiary-fixed-dim text-on-tertiary-fixed flex items-center justify-center mb-5">
+<span class="material-symbols-outlined text-[26px]">verified</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-primary mb-2">Quality Products</h3>
+<p class="font-body-sm text-body-sm text-primary-fixed">
+              100% sealed, batch-verified fertilizers and agrochemicals directly from top manufacturers.
+            </p>
+</div>
+<div class="bg-primary-container/80 backdrop-blur-sm rounded-xl p-6 border border-on-primary/10 hover:border-tertiary-fixed-dim/50 transition-colors duration-200">
+<div class="w-12 h-12 rounded-lg bg-tertiary-fixed-dim text-on-tertiary-fixed flex items-center justify-center mb-5">
+<span class="material-symbols-outlined text-[26px]">handshake</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-primary mb-2">Trusted Services</h3>
+<p class="font-body-sm text-body-sm text-primary-fixed">
+              Over 15 years of transparent dealings, reliable stock availability, and on-time farm delivery.
+            </p>
+</div>
+<div class="bg-primary-container/80 backdrop-blur-sm rounded-xl p-6 border border-on-primary/10 hover:border-tertiary-fixed-dim/50 transition-colors duration-200">
+<div class="w-12 h-12 rounded-lg bg-tertiary-fixed-dim text-on-tertiary-fixed flex items-center justify-center mb-5">
+<span class="material-symbols-outlined text-[26px]">psychology</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-primary mb-2">Expert Guidance</h3>
+<p class="font-body-sm text-body-sm text-primary-fixed">
+              Dedicated agronomists ready to help you diagnose crop stress and optimize input efficiency.
+            </p>
+</div>
+<div class="bg-primary-container/80 backdrop-blur-sm rounded-xl p-6 border border-on-primary/10 hover:border-tertiary-fixed-dim/50 transition-colors duration-200">
+<div class="w-12 h-12 rounded-lg bg-tertiary-fixed-dim text-on-tertiary-fixed flex items-center justify-center mb-5">
+<span class="material-symbols-outlined text-[26px]">payments</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-primary mb-2">Affordable Prices</h3>
+<p class="font-body-sm text-body-sm text-primary-fixed">
+              Competitive wholesale and retail pricing designed to maximize farmer profitability.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. Featured Products -->
+<section class="py-20 lg:py-24 bg-surface-container-low" id="featured">
+<div class="max-w-7xl mx-auto px-4 md:px-8">
+<div class="text-center max-w-2xl mx-auto mb-14">
+<span class="inline-block font-label-sm text-label-sm uppercase tracking-wider text-secondary bg-secondary-container/50 px-3.5 py-1.5 rounded-full mb-3">
+            Featured Products
+          </span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary mb-4">
+            Best-Selling Farm Inputs
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Top-rated fertilizers and crop protection essentials trusted by thousands of growers this season.
+          </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Featured 1 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden ambient-card flex flex-col">
+<div class="relative aspect-[4/3] bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A clean, modern commercial fertilizer bag labeled Sona Urea 50kg resting beside lush green wheat stalks on a bright white studio-style agricultural surface. Crisp lighting, deep green and golden yellow accents, high-resolution product photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBk0ojcMtyJDrUw4AvPhautWMo2-7eZLM196qpJmRCmadkNIU9ChwHjtDbhYfgZhhKJ6OhKCv0iQbU5SR5_ehYnCX8tEzY_M3mU5nyMLGeMYsIxOFzh-Kht5a8MbHRGWjlUvCnraToCwEbg55g9HcQsbQedcPLFArppi6JR5cALLxsYz41EQJ45fbBVxCCbYxgCF5YhSATnF3p3DJg9td-251d5fIwLqcTCfIrGbeQ"/>
+<span class="absolute top-3 left-3 bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm px-3 py-1 rounded-full">
+                Best Seller
+              </span>
+</div>
+<div class="p-5 flex-1 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-1 text-on-tertiary-container mb-2">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant ml-1">(4.9)</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-1">FFC Sona Urea (50kg)</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">
+                  46% Nitrogen prilled urea for rapid vegetative growth and lush green foliage.
+                </p>
+</div>
+<div class="pt-4 border-t border-outline-variant/30 flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-primary">PKR 4,650</span>
+<a class="inline-flex items-center gap-1 bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg px-4 py-2 rounded-lg transition-colors" href="#contact">
+<span>Buy Now</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Featured 2 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden ambient-card flex flex-col">
+<div class="relative aspect-[4/3] bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A premium 50kg bag of Sona DAP Diammonium Phosphate fertilizer surrounded by healthy young corn seedlings in rich dark soil. Bright, clean editorial product photography with deep forest green and crisp white aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyL14xsmtgNeUMfwN0Qq0RfBaKJc-x-0GYd9StIF5wnYG8ifKqMD6xKEYSLHNog0veTzzPzMkKLZTr3DnaIqUMwNxd3p9uhgSQXAlNijUCUZoJMwUkX9ZW-368-22zctEzUsnWgO8QzmZS0P-yZfXU0RneDMdtOZ6hTMKWFObPnzB2SJ2rVA7OrSuS5wSIOqAyqmfSYj2HS-LCI-dGkRRsik67iy31BjopdR58OZQ"/>
+<span class="absolute top-3 left-3 bg-secondary-container text-on-secondary-container font-label-sm text-label-sm px-3 py-1 rounded-full">
+                High Demand
+              </span>
+</div>
+<div class="p-5 flex-1 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-1 text-on-tertiary-container mb-2">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant ml-1">(4.9)</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-1">Sona DAP (50kg)</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">
+                  18-46-0 granular phosphate for strong root development and early crop vigor.
+                </p>
+</div>
+<div class="pt-4 border-t border-outline-variant/30 flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-primary">PKR 12,400</span>
+<a class="inline-flex items-center gap-1 bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg px-4 py-2 rounded-lg transition-colors" href="#contact">
+<span>Buy Now</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Featured 3 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden ambient-card flex flex-col">
+<div class="relative aspect-[4/3] bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A sleek 1-liter agricultural foliar spray bottle with green and gold label next to vibrant healthy cotton leaves. Clean minimalist commercial product photography with soft natural daylight and crisp white background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhQNQsRvI23vWdmoCd9j4LdcpNgSHXdoMlEByzdk2pS4UkMRT_zFVvwD-1y4TXD-GEj2xCzM8NY2L6pGxpp1mh7kEFod06UxwQX-uTxy-ti4IJVW-p-GsYs1eZ8L3fhAhnh6swftwKHdJarC-zUWgJzfD2pFz8sgnl1xii6lK7vAUiUluX5Wvp5SfSs4poR1qnI3ejOnD-4I28UyGfJGe3bjhxCKA-aVjvNtTDOWc"/>
+</div>
+<div class="p-5 flex-1 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-1 text-on-tertiary-container mb-2">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star_half</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant ml-1">(4.8)</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-1">Pro-Shield Pesticide (1L)</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">
+                  Fast-acting systemic crop protection against sucking pests and caterpillars.
+                </p>
+</div>
+<div class="pt-4 border-t border-outline-variant/30 flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-primary">PKR 2,850</span>
+<a class="inline-flex items-center gap-1 bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg px-4 py-2 rounded-lg transition-colors" href="#contact">
+<span>Buy Now</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Featured 4 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden ambient-card flex flex-col">
+<div class="relative aspect-[4/3] bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A sealed 10kg sack of certified golden hybrid maize seeds with a small wooden scoop of plump golden corn kernels beside it. Warm editorial agricultural photography with deep green and golden yellow tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8rb6fVUxe62eklm0fsAB1DV1PzDlhXiOQ1Ee1vAkDJbK6pOxKW3xKPMXHibQqWUutdZoF-cpzwkLYpz5jsCBvOCl3W-brT1jj0_G18zIhw4x436DeD_imgU2SMBm7uZNSlK2lAfAwD7irwfQJYNYyyzRkVk_MAsNCHE1Y-tLrPjNk0jwxYz6nq3KlIT-PKU_iBei05CfrYh_MZRGJXO1821nOD2Cr8hIsDw_cSdA"/>
+</div>
+<div class="p-5 flex-1 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-1 text-on-tertiary-container mb-2">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant ml-1">(5.0)</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-1">Hybrid Maize Seeds (10kg)</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">
+                  High-yield, drought-tolerant hybrid seeds with 95%+ germination guarantee.
+                </p>
+</div>
+<div class="pt-4 border-t border-outline-variant/30 flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-primary">PKR 6,200</span>
+<a class="inline-flex items-center gap-1 bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg px-4 py-2 rounded-lg transition-colors" href="#contact">
+<span>Buy Now</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. Farmer Testimonials -->
+<section class="py-20 lg:py-24 bg-background" id="testimonials">
+<div class="max-w-7xl mx-auto px-4 md:px-8">
+<div class="text-center max-w-2xl mx-auto mb-14">
+<span class="inline-block font-label-sm text-label-sm uppercase tracking-wider text-secondary bg-secondary-container/50 px-3.5 py-1.5 rounded-full mb-3">
+            Testimonials
+          </span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary mb-4">
+            Trusted by Progressive Farmers
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Hear directly from growers who have transformed their seasonal yields with our products and guidance.
+          </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="bg-surface-container-lowest rounded-xl p-7 ambient-card flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-1 text-on-tertiary-container mb-4">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface mb-6">
+                “Switching to Shahzaib Agriculture’s recommended DAP and Urea schedule increased my wheat yield by nearly 18% per acre. Their products are always 100% genuine.”
+              </p>
+</div>
+<div class="flex items-center gap-3 pt-4 border-t border-outline-variant/30">
+<div class="w-10 h-10 rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center font-label-lg text-label-lg">
+                MA
+              </div>
+<div>
+<p class="font-label-lg text-label-lg text-primary">Muhammad Akram</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Multan, Punjab</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-7 ambient-card flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-1 text-on-tertiary-container mb-4">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface mb-6">
+                “Their agronomist visited our cotton fields during a pest outbreak and prescribed the exact spray needed. We saved our entire crop and avoided unnecessary costs.”
+              </p>
+</div>
+<div class="flex items-center gap-3 pt-4 border-t border-outline-variant/30">
+<div class="w-10 h-10 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-label-lg text-label-lg">
+                TK
+              </div>
+<div>
+<p class="font-label-lg text-label-lg text-primary">Tariq Mahmood</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Sahiwal, Punjab</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-7 ambient-card flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-1 text-on-tertiary-container mb-4">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface mb-6">
+                “Reliable stock even during peak sowing season, fair prices, and fast delivery straight to our farm. Shahzaib Agriculture is our go-to partner every year.”
+              </p>
+</div>
+<div class="flex items-center gap-3 pt-4 border-t border-outline-variant/30">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant flex items-center justify-center font-label-lg text-label-lg">
+                ZI
+              </div>
+<div>
+<p class="font-label-lg text-label-lg text-primary">Zafar Iqbal</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Bahawalpur, Punjab</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 9. Contact Section -->
+<section class="py-20 lg:py-24 bg-surface-container-low" id="contact">
+<div class="max-w-7xl mx-auto px-4 md:px-8">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<div class="lg:col-span-5">
+<span class="inline-block font-label-sm text-label-sm uppercase tracking-wider text-secondary bg-secondary-container/50 px-3.5 py-1.5 rounded-full mb-3">
+              Contact Us
+            </span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary mb-4">
+              Let’s Grow Together
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">
+              Need bulk fertilizer pricing, crop protection advice, or a custom quote? Reach out to our team directly via WhatsApp, phone, or the inquiry form.
+            </p>
+<a class="inline-flex items-center gap-3 bg-secondary hover:bg-primary text-on-secondary font-label-lg text-label-lg px-6 py-3.5 rounded-lg shadow-sm hover:-translate-y-0.5 transition-all duration-200 mb-8" href="https://wa.me/923001234567" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined">chat</span>
+<span>Chat on WhatsApp</span>
+</a>
+<div class="space-y-5">
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 rounded-lg bg-surface-container-lowest text-primary flex items-center justify-center shrink-0 shadow-sm">
+<span class="material-symbols-outlined">call</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg text-primary">Phone</p>
+<p class="font-body-md text-body-md text-on-surface-variant">+92 300 1234567</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 rounded-lg bg-surface-container-lowest text-primary flex items-center justify-center shrink-0 shadow-sm">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg text-primary">Email</p>
+<p class="font-body-md text-body-md text-on-surface-variant">info@shahzaibagri.com</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 rounded-lg bg-surface-container-lowest text-primary flex items-center justify-center shrink-0 shadow-sm">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg text-primary">Physical Location</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Main Grain Market Road, Multan, Punjab, Pakistan</p>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-7">
+<form class="bg-surface-container-lowest rounded-xl p-6 md:p-8 ambient-card space-y-5" id="contact-form">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Send Us a Message</h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+<div>
+<label class="block font-label-lg text-label-lg text-primary mb-2" for="name">Name</label>
+<input class="w-full rounded-lg border border-outline-variant bg-surface-container-lowest px-4 py-3 font-body-md text-body-md text-on-surface focus:border-secondary focus:ring-2 focus:ring-secondary/20 outline-none transition-all" id="name" placeholder="Your full name" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-primary mb-2" for="contact-info">Phone / Email</label>
+<input class="w-full rounded-lg border border-outline-variant bg-surface-container-lowest px-4 py-3 font-body-md text-body-md text-on-surface focus:border-secondary focus:ring-2 focus:ring-secondary/20 outline-none transition-all" id="contact-info" placeholder="+92 300 0000000 or email" required="" type="text"/>
+</div>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-primary mb-2" for="message">Message</label>
+<textarea class="w-full rounded-lg border border-outline-variant bg-surface-container-lowest px-4 py-3 font-body-md text-body-md text-on-surface focus:border-secondary focus:ring-2 focus:ring-secondary/20 outline-none transition-all" id="message" placeholder="Tell us about your crop, acreage, or product requirements..." required="" rows="4"></textarea>
+</div>
+<button class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg px-8 py-3.5 rounded-lg shadow-sm hover:-translate-y-0.5 transition-all duration-200" type="submit">
+<span>Send Message</span>
+<span class="material-symbols-outlined text-[18px]">send</span>
+</button>
+<p class="hidden font-body-sm text-body-sm text-secondary pt-2" id="form-status">
+                Thank you! Your inquiry has been received. Our agronomy team will contact you shortly.
+              </p>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- 10. Footer -->
+<footer class="bg-primary text-on-primary">
+<div class="max-w-7xl mx-auto px-4 md:px-8 py-12">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-on-primary/15">
+<div class="md:col-span-5">
+<div class="flex items-center gap-2.5 mb-4">
+<span class="w-9 h-9 rounded-lg bg-tertiary-fixed-dim text-on-tertiary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined">eco</span>
+</span>
+<span class="font-title-md text-title-md text-on-primary">Shahzaib Agriculture &amp; Fertilizers</span>
+</div>
+<p class="font-body-sm text-body-sm text-primary-fixed max-w-sm mb-5">
+            Your trusted partner for authentic fertilizers, crop protection, certified seeds, and expert agronomic guidance.
+          </p>
+<div class="flex items-center gap-3">
+<a aria-label="Facebook" class="w-9 h-9 rounded-lg bg-primary-container hover:bg-secondary text-on-primary flex items-center justify-center transition-colors" href="#contact">
+<span class="material-symbols-outlined text-[18px]">public</span>
+</a>
+<a aria-label="WhatsApp" class="w-9 h-9 rounded-lg bg-primary-container hover:bg-secondary text-on-primary flex items-center justify-center transition-colors" href="#contact">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+</a>
+<a aria-label="Email" class="w-9 h-9 rounded-lg bg-primary-container hover:bg-secondary text-on-primary flex items-center justify-center transition-colors" href="mailto:info@shahzaibagri.com">
+<span class="material-symbols-outlined text-[18px]">mail</span>
+</a>
+</div>
+</div>
+<div class="md:col-span-4">
+<h4 class="font-label-lg text-label-lg text-tertiary-fixed-dim mb-4">Quick Links</h4>
+<ul class="grid grid-cols-2 gap-2.5">
+<li><a class="font-body-sm text-body-sm text-primary-fixed hover:text-on-primary transition-colors" href="#home">Home</a></li>
+<li><a class="font-body-sm text-body-sm text-primary-fixed hover:text-on-primary transition-colors" href="#about">About Us</a></li>
+<li><a class="font-body-sm text-body-sm text-primary-fixed hover:text-on-primary transition-colors" href="#products">Products</a></li>
+<li><a class="font-body-sm text-body-sm text-primary-fixed hover:text-on-primary transition-colors" href="#services">Services</a></li>
+<li><a class="font-body-sm text-body-sm text-primary-fixed hover:text-on-primary transition-colors" href="#contact">Contact</a></li>
+<li><a class="font-body-sm text-body-sm text-primary-fixed hover:text-on-primary transition-colors" href="#contact">Privacy Policy</a></li>
+</ul>
+</div>
+<div class="md:col-span-3">
+<h4 class="font-label-lg text-label-lg text-tertiary-fixed-dim mb-4">Business Hours</h4>
+<ul class="space-y-2 font-body-sm text-body-sm text-primary-fixed">
+<li>Mon – Sat: 8:00 AM – 7:00 PM</li>
+<li>Sunday: Closed</li>
+<li class="pt-1 text-on-primary">+92 300 1234567</li>
+</ul>
+</div>
+</div>
+<div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+<p class="font-body-sm text-body-sm text-primary-fixed">
+          © 2025 Shahzaib Agriculture &amp; Fertilizers. All rights reserved.
+        </p>
+<p class="font-label-sm text-label-sm text-primary-fixed-dim">
+          Cultivating Trust &amp; Prosperity
+        </p>
+</div>
+</div>
+</footer>
+<script>
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+      mobileMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+        });
+      });
+    }
+
+    const contactForm = document.getElementById('contact-form');
+    const formStatus = document.getElementById('form-status');
+    if (contactForm && formStatus) {
+      contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        formStatus.classList.remove('hidden');
+        contactForm.reset();
+      });
+    }
+  </script>
+</body></html>
